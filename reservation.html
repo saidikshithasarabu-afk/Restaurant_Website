@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Global Taste Restaurant</title>
+    <link rel="stylesheet" href="restaurant.css">
+</head>
+<body>
+
+<header>
+    <h1>Global Taste Restaurant</h1>
+    <p><strong>4 Cuisines | One Destination</strong></p>
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="italian.html">Italian</a>
+    <a href="indian.html">Indian</a>
+    <a href="chinese.html">Chinese</a>
+    <a href="mexican.html">Mexican</a>
+    <a href="reservation.html">Reservation form</a>
+</nav>
+<section>
+<h3>Reservation Form</h3>
+    <form onsubmit="return showMessage()">
+        <label>Name:</label>
+        <input type="text" required>
+
+        <label>Email:</label>
+        <input type="email" required>
+
+        <label>Phone:</label>
+        <input type="tel">
+
+        <label>Select Cuisine:</label>
+        <select>
+            <option>Italian</option>
+            <option>Indian</option>
+            <option>Chinese</option>
+            <option>Mexican</option>
+        </select>
+
+        <label>Date:</label>
+        <input type="date">
+
+        <label>Message:</label>
+        <textarea rows="4"></textarea>
+
+        <input type="submit" value="Book Now">
+    </form>
+    </section>
+    <script>
+        function showMessage(){
+            alert("Table has been reserved");
+        }
+    </script>
+<footer>
+    <p>&copy; 2026 Global Taste Restaurant</p>
+</footer>
+
+</body>
+</html>
